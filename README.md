@@ -1,11 +1,11 @@
 # Hi there, I'm Noel👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Frontend+Developer;DeFi+Engineer;React+Enthusiast;Always+Learning+New+Tech" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF&center=true&vCenter=true&width=435&lines=Web3+Frontend+Engineer;Blockchain+Enthusiast;Always+Learning+New+Tech" alt="Typing SVG" />
 </div>
 
 ## 🚀 About Me
-I'm a **Frontend Developer transitioning into DeFi Engineering**, blending modern web interfaces with decentralized protocols. Based in **Abuja, FCT**, I am passionate about writing secure smart contracts, understanding token economics, and building trustless applications.
+I'm a **Frontend Developer transitioning**, blending modern web interfaces with decentralized protocols. Based in **Abuja, FCT**, I am passionate about writing secure smart contracts, understanding token economics, and building trustless applications.
 
 - 🔭 Currently building: Decentralized lending protocols and staking vaults
 - 🌱 Learning: Solidity, EVM mechanics, Foundry testing, and DeFi security
@@ -45,7 +45,7 @@ I'm a **Frontend Developer transitioning into DeFi Engineering**, blending moder
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noel-eruotor-7b7210316)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/activenoel)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/noell.jr)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/noel.jsx)
 
 </div>
 
