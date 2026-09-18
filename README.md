@@ -1,12 +1,10 @@
 # Hi there, I'm Noel👋
-
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF&center=true&vCenter=true&width=435&lines=Web3+Frontend+Engineer;Blockchain+Enthusiast;Always+Learning+New+Tech" alt="Typing SVG" />
 </div>
 
 ## 🚀 About Me
-I'm a **Frontend Developer transitioning**, blending modern web interfaces with decentralized protocols. Based in **Abuja, FCT**, I am passionate about writing secure smart contracts, understanding token economics, and building trustless applications.
-
+I'm a Frontend engineer based in Abuja, Nigeria, focused on Web3 and DeFi. Final-year Software Engineering student building trustless, secure applications.
 - 🔭 Currently building: Decentralized lending protocols and staking vaults
 - 🌱 Learning: Solidity, EVM mechanics, Foundry testing, and DeFi security
 - 💡 Focus: Writing clean, 100% test-covered smart contracts and optimizing gas costs
@@ -16,7 +14,6 @@ I'm a **Frontend Developer transitioning**, blending modern web interfaces with 
 **Web3 & DeFi Engineering**
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 ![Ethers.js](https://img.shields.io/badge/Ethers.js-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white)
 
 **Frontend**
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
