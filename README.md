@@ -1,53 +1,68 @@
-# Hi there, I'm Noel👋
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF&center=true&vCenter=true&width=435&lines=Web3+Frontend+Engineer;Blockchain+Enthusiast;Always+Learning+New+Tech" alt="Typing SVG" />
+  <h1>Hi there, I'm Noel 👋</h1>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=560&lines=Frontend+Engineer+%E2%80%94+Financial+%26+Decentralized+Apps;Building+High-Trust+Payment+%26+Web3+Interfaces;TypeScript+%7C+Next.js+%7C+PostgreSQL+%7C+Solidity" alt="Typing SVG" />
 </div>
 
 ## 🚀 About Me
-I'm a Frontend engineer based in Abuja, Nigeria, focused on Web3 and DeFi. Final-year Software Engineering student building trustless, secure applications.
-- 🔭 Currently building: Decentralized lending protocols and staking vaults
-- 🌱 Learning: Solidity, EVM mechanics, Foundry testing, and DeFi security
-- 💡 Focus: Writing clean, 100% test-covered smart contracts and optimizing gas costs
-- 🎯 Goal: To transition fully into a Web3/DeFi Engineer role
+I'm a **Frontend & Full-Stack Software Engineer** based in Abuja, Nigeria, specializing in **Financial & Decentralized Applications** (final-year B.S. Software Engineering student at Veritas University). I build reliable, high-trust web interfaces where financial precision, state integrity, and frictionless user experience matter.
+
+- 🔭 **Currently building:** **Krafta** (dual-sided escrow & dispute marketplace) and **DeFi Esusu Hub** (automated rotating-savings & yield protocol)
+- ⚙️ **Engineering focus:** Deterministic `BigInt` financial math, idempotent payment/escrow state machines, and seedless ERC-4337 smart-account UX
+- 🌱 **Deepening mastery:** Double-entry PostgreSQL ledger architecture, Viem/Wagmi transaction resilience, and Foundry invariant testing
+- 🎯 **Open to:** Frontend & Full-Stack Engineering roles across **FinTech, SaaS, and Web3** teams (local & global remote)
+
+## 📌 Featured Systems
+| Project | Architecture & Engineering Focus | Stack |
+| :--- | :--- | :--- |
+| **[Krafta](https://krafta-eight.vercel.app)** | Dual-sided escrow state machine, RBAC across customer/provider/admin workflows, and in-platform dispute resolution | `Next.js 15` `TypeScript` `Prisma` `PostgreSQL` |
+| **DeFi Esusu Hub** | Digitized rotating-savings pools with Aave V3 yield routing, Chainlink Automation payouts, and gasless ERC-4337 onboarding via Pimlico | `Next.js` `Wagmi v2` `Viem` `Solidity` `Foundry` |
 
 ## 🛠️ Tech Stack
-**Web3 & DeFi Engineering**
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Ethers.js](https://img.shields.io/badge/Ethers.js-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+**Frontend & Mobile**
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=000000" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+</p>
 
-**Animation & 3D**
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
+**Backend & Databases**
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+</p>
 
-**Backend, Testing & Tools**
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Foundry](https://img.shields.io/badge/Foundry-FF6B35?style=for-the-badge&logo=ethereum&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+**Web3 & Smart Contracts**
+<p>
+  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
+  <img src="https://img.shields.io/badge/Foundry-FF6B35?style=for-the-badge&logo=ethereum&logoColor=white" alt="Foundry" />
+  <img src="https://img.shields.io/badge/Wagmi_v2-1E293B?style=for-the-badge&logo=wagmi&logoColor=white" alt="Wagmi v2" />
+  <img src="https://img.shields.io/badge/Viem-0F172A?style=for-the-badge&logo=ethereum&logoColor=38BDF8" alt="Viem" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+</p>
 
 ## 🌐 Let's Connect
 
 <div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noel-eruotor-7b7210316)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/activenoel)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/noel.jsx)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://noel-eruotor.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noel-eruotor-7b7210316/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/activenoel)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/noelisactive)
 
 </div>
 
 ---
 
 <div align="center">
-  <b>✨ Let's work together to create something extraordinary! ✨</b>
+  <b>✨ Building reliable, high-trust financial and decentralized interfaces. Let's connect! ✨</b>
 </div>
