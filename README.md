@@ -4,7 +4,7 @@
 </div>
 
 ## 🚀 About Me
-I'm a **Frontend & Full-Stack Software Engineer** based in Abuja, Nigeria, specializing in **Financial & Decentralized Applications** (final-year B.S. Software Engineering student at Veritas University). I build reliable, high-trust web interfaces where financial precision, state integrity, and frictionless user experience matter.
+I'm a **Frontend Engineer** based in Abuja, Nigeria, specializing in **Financial & Decentralized Applications** (final-year B.S. Software Engineering student at Veritas University). I build reliable, high-trust web interfaces where financial precision, state integrity, and frictionless user experience matter.
 
 - 🔭 **Currently building:** **Krafta** (dual-sided escrow & dispute marketplace) and **DeFi Esusu Hub** (automated rotating-savings & yield protocol)
 - ⚙️ **Engineering focus:** Deterministic `BigInt` financial math, idempotent payment/escrow state machines, and seedless ERC-4337 smart-account UX
